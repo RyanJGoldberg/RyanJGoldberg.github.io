@@ -2,9 +2,9 @@
 title: "Ryan Goldberg"
 name: "Ryan Goldberg"
 description: "Ph.D. candidate · Computer Vision & Remote Sensing"
-url: "https://ryanjgold.github.io"
+url: "https://ryanjgoldberg.github.io"
 baseurl: ""   # leave blank for user site
-repository: "ryanjgold/ryanjgold.github.io"
+repository: "RyanJGoldberg/RyanJGoldberg.github.io"
 
 # AcademicPages theme switcher
 site_theme: air
