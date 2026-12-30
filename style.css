@@ -1,0 +1,72 @@
+/* Colors live here so a theme can be changed in one place. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1c2429;
+  --muted: #586670;
+  --accent: #0f5c7a;
+  --rule: #dbe2e6;
+  --fill: #e6eef1;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #11181c; --text: #e6ecef; --muted: #a2b0b8; --accent: #7cc7e3; --rule: #2a363d; --fill: #1d2a31; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.page { max-width: 1040px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+h1 { margin: 0 0 1.25rem; font-size: 2.75rem; line-height: 1.1; font-weight: 650; }
+h2 { margin: 4rem 0 1.5rem; font-size: 1.85rem; line-height: 1.2; font-weight: 650; }
+h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; font-weight: 650; }
+
+.about { display: flex; gap: 3.5rem; align-items: flex-start; justify-content: space-between; }
+.bio { flex: 1; max-width: 44rem; }
+.bio p { margin: 0 0 1rem; }
+.portrait {
+  flex: 0 0 240px; width: 240px; height: 240px; border-radius: 50%; object-fit: cover;
+  display: grid; place-items: center; background: var(--fill); color: var(--muted); font-size: 1rem;
+}
+
+.contact { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.contact a { display: inline-flex; align-items: center; gap: .5rem; padding: .4rem 0; }
+.contact svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.paper { display: flex; gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
+.figure { flex: 0 0 336px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--fill); }
+.figure img, .figure svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.paper p { margin: .45rem 0 0; }
+.authors { color: var(--muted); }
+.authors strong { color: var(--text); }
+.venue { font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.links a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 720px) {
+  .page { padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 2.35rem; }
+  h2 { margin-top: 3rem; }
+  .about { flex-direction: column-reverse; gap: 1.5rem; }
+  .portrait { flex-basis: auto; width: 168px; height: 168px; }
+  .paper { flex-direction: column; align-items: stretch; gap: 1rem; }
+  .figure { flex-basis: auto; }
+}
+
+/* Live satellite banner */
+.banner { position: relative; height: clamp(260px, 34vw, 460px); overflow: hidden; background: #000; color: #fff; }
+.banner img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(0 0 0 / .8), rgb(0 0 0 / .1) 60%, transparent); }
+.banner-text { position: absolute; z-index: 1; inset: auto 0 0; max-width: 1040px; margin: 0 auto; padding: 0 1.5rem 1.25rem; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .25rem 2rem; }
+.banner h1 { margin: 0; }
+.banner-credit { margin: 0; font-size: .875rem; }
+.banner-credit a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.banner + .page { padding-top: 2.5rem; }
+@media (max-width: 720px) { .banner-text { padding: 0 1.25rem 1rem; } }

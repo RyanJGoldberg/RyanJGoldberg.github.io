@@ -1,28 +1,58 @@
-<!-- index.html in RyanJGoldberg.github.io -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Ryan Goldberg | PhD Student</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Goldberg | PhD Candidate, CCNY</title>
+  <meta name="description" content="Ryan Goldberg is a PhD candidate in Electrical Engineering at The City College of New York, working on computer vision for remote sensing.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hi, I'm Ryan!</h1>
-  <p>I am a PhD candidate at the CCNY Grove School of Engineering studying computer‑vision research with application to remote sensing. I am a NOAA CESSRST-II Fellow</p>
-  <nav>
-    <a href="#research">Research</a> ·
-    <a href="#publications">Publications</a> ·
-    <a href="https://media-lab.ccny.cuny.edu/">Lab</a> ·
-    <a href="https://orcid.org/0009-0001-5471-6739">ORCID</a>
-  </nav>
-  <h2 id="publications">Publications</h2>
-  <ul>
-    <li>
-      <strong>Goldberg, R.</strong>, Pei, T., Moshary, F., &amp; Tian, Y. (2025).
-      Advancing Landslide Susceptibility Mapping across Heterogeneous Regions with Deep Learning-Based Domain Adaptation.
-      <em>Geotechnical Frontiers 2025</em>, ASCE, 30–39.
-      <a href="https://doi.org/10.1061/9780784485989.004">https://doi.org/10.1061/9780784485989.004</a>
-    </li>
-  </ul>
+<header class="banner">
+  <!-- NOAA replaces these files with a new picture about every 5 minutes. If NOAA is unreachable, the saved copy is shown. -->
+  <img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/2500x1500.jpg" srcset="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg 1250w, https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/2500x1500.jpg 2500w" sizes="100vw"
+       onerror="this.onerror=null;this.removeAttribute('srcset');this.src='assets/earth-fallback.jpg'" alt="Recent view of the United States from the GOES-19 weather satellite">
+  <div class="banner-text">
+    <h1>Ryan Goldberg</h1>
+    <p class="banner-credit">Latest view: <a href="https://www.star.nesdis.noaa.gov/goes/conus.php?sat=G19">NOAA GOES-19</a></p>
+  </div>
+</header>
+<main class="page">
+  <section class="about" id="about">
+    <div class="bio">
+      <p>I am a PhD candidate in Electrical Engineering at the Grove School of Engineering, The City College of New York (CCNY), a member of the <a href="https://media-lab.ccny.cuny.edu/">CCNY Media Lab</a>, and a NOAA CESSRST-II Fellow.</p>
+      <ul class="contact">
+        <li><a href="https://orcid.org/0009-0001-5471-6739"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 10.5V17M8 7.2v.1M12 17V8h2a4.5 4.5 0 0 1 0 9z"/></svg>ORCID</a></li>
+        <li><a href="https://github.com/RyanJGoldberg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2 id="publications">Research</h2>
+
+    <article class="paper">
+      <!-- Placeholder drawing (contour lines). Replace with a figure from the paper. -->
+      <div class="figure"><svg viewBox="0 0 336 252" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="336" height="252" fill="#23505f"/>
+        <g fill="none" stroke="#a9d3cf" stroke-width="1.5" opacity=".8">
+          <path d="M132 96c18-20 52-18 62 4s-8 42-34 44-46-28-28-48z"/>
+          <path d="M112 86c28-34 88-32 104 4s-12 72-56 74-78-46-48-78z"/>
+          <path d="M92 74c38-46 124-44 146 6s-16 102-78 106S52 122 92 74z"/>
+          <path d="M70 62c50-60 164-56 190 8s-20 134-100 138S18 124 70 62z"/>
+          <path d="M46 48c64-74 206-70 238 12s-26 168-124 172S-20 126 46 48z"/>
+          <path d="M20 34c80-90 250-84 290 16s-32 204-150 208S-60 126 20 34z"/>
+        </g>
+      </svg></div>
+      <div>
+        <h3><a href="https://doi.org/10.1061/9780784485989.004">Advancing Landslide Susceptibility Mapping across Heterogeneous Regions with Deep Learning-Based Domain Adaptation</a></h3>
+        <p class="authors"><strong>Ryan Goldberg</strong>, Te Pei, Fred Moshary, Yingli Tian</p>
+        <p class="venue">Geotechnical Frontiers 2025 (ASCE)</p>
+        <p class="links"><a href="https://doi.org/10.1061/9780784485989.004">[Paper]</a></p>
+      </div>
+    </article>
+  </section>
+
+</main>
 </body>
 </html>
