@@ -41,7 +41,7 @@ h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; font-weight: 650; }
 .contact svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .paper { display: flex; gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
-.figure { flex: 0 0 336px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--fill); }
+.figure { display: block; flex: 0 0 336px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid var(--rule); }
 .figure img, .figure svg { display: block; width: 100%; height: 100%; object-fit: cover; }
 .paper p { margin: .45rem 0 0; }
 .authors { color: var(--muted); }
@@ -49,6 +49,8 @@ h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; font-weight: 650; }
 .venue { font-weight: 600; }
 .links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 .links a { text-decoration: underline; text-underline-offset: 3px; }
+
+.paper .credit { color: var(--muted); font-size: .875rem; }
 
 @media (max-width: 720px) {
   .page { padding: 2rem 1.25rem 4rem; }
