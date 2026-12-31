@@ -6,6 +6,7 @@
   <title>Ryan Goldberg | PhD Candidate, CCNY</title>
   <meta name="description" content="Ryan Goldberg is a PhD candidate in Electrical Engineering at The City College of New York, working on computer vision for remote sensing.">
   <link rel="stylesheet" href="style.css">
+  <script src="compare.js" defer></script>
 </head>
 <body>
 <header class="banner">
@@ -33,13 +34,25 @@
     <h2 id="publications">Research</h2>
 
     <article class="paper">
-      <a class="figure" href="https://doi.org/10.1061/9780784485989.004" tabindex="-1"><img src="assets/landslide-paper.jpg" alt="Two landslide susceptibility maps of the Willamette Valley, Oregon, colored from green (low) to red (high)."></a>
+      <div class="compare">
+        <div class="compare-view">
+          <img src="assets/landslide-before.jpg" width="686" height="750" alt="Landslide susceptibility map of the Willamette Valley, Oregon, before adapting the model: large areas in the center and west are marked high risk.">
+          <img class="after" src="assets/landslide-after.jpg" width="686" height="750" alt="The same map after adaptation: mostly low risk, with high risk concentrated in the north.">
+          <span class="handle" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" step="0.1" aria-label="Slide to compare the maps before and after adaptation">
+        </div>
+        <div class="compare-labels">
+          <p><strong>Before Adaptation</strong><br>RP 37.1%<br>AUC 0.635</p>
+          <p><strong>After Adaptation</strong><br>RP 92.1%<br>AUC 0.836</p>
+        </div>
+      </div>
       <div>
         <h3><a href="https://doi.org/10.1061/9780784485989.004">Advancing Landslide Susceptibility Mapping across Heterogeneous Regions with Deep Learning-Based Domain Adaptation</a></h3>
         <p class="authors"><strong>Ryan Goldberg</strong>, Te Pei, Fred Moshary, Yingli Tian</p>
         <p class="venue">Geotechnical Frontiers 2025 (ASCE)</p>
+        <p class="credit">RP = relative performance, compared with a model trained only on local data (100%).</p>
         <p class="links"><a href="https://doi.org/10.1061/9780784485989.004">[Paper]</a> <a href="https://par.nsf.gov/servlets/purl/10639087">[Free PDF]</a></p>
-        <p class="credit">Image: cropped from Figure 4, <a href="https://doi.org/10.1061/9780784485989.004">Goldberg et al. (2025)</a> © ASCE</p>
+        <p class="credit">Image: adapted from Figure 4, <a href="https://doi.org/10.1061/9780784485989.004">Goldberg et al. (2025)</a> © ASCE. Terrain and water: USGS.</p>
       </div>
     </article>
   </section>
